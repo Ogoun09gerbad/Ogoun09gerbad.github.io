@@ -1667,3 +1667,30 @@ section,
 .traffic-detection:hover { background: rgba(26,79,214,0.03); }
 .object-detection:hover  { background: rgba(26,79,214,0.03); }
 .dl-competition:hover    { background: rgba(26,79,214,0.03); }
+/* Bilingual language controls */
+.language-switch {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  margin: 14px auto 0;
+}
+
+.language-switch button {
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 4px;
+  background: transparent;
+  color: #fff;
+  padding: 4px 9px;
+  font: 500 11px var(--nav-font), sans-serif;
+  cursor: pointer;
+}
+
+.language-switch button[aria-pressed="true"] {
+  background: var(--accent-color);
+  border-color: var(--accent-color);
+}
+
+.language-switch button:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}

@@ -4,8 +4,11 @@
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
   <title>Géraud Ogounchi | Data Scientist & AI Researcher</title>
-  <meta content="Portfolio of Géraud Badélé Ogounchi  Master's Student in Data Science at AIMS Senegal. Projects in Computer Vision, Air Quality Forecasting, Medical AI, and Applied Mathematics." name="description">
-  <meta content="data science, machine learning, computer vision, deep learning, AIMS Senegal, brain tumor MRI, air quality forecasting, submodular optimization, PyTorch" name="keywords">
+  <meta content="Portfolio of Géraud Badélé Ogounchi, Data Scientist and AI Researcher based in Lomé, Togo. Research and applied work in NLP, speech recognition, clinical AI and local-language technologies." name="description">
+  <meta content="data science, artificial intelligence, machine learning, NLP, speech recognition, clinical AI, AIMS Senegal, mathematical modeling" name="keywords">
+  <meta property="og:title" content="Géraud Badélé Ogounchi | Data Scientist &amp; AI Researcher">
+  <meta property="og:description" content="Applied AI research and mathematical modeling for real-world problems in Africa.">
+  <meta property="og:url" content="https://ogoun09gerbad.github.io/">
 
   <link href="assets/img/favicon.png" rel="icon">
   <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
@@ -14,7 +17,7 @@
   <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">m
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
   <link href="assets/vendor/aos/aos.css" rel="stylesheet">
   <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
@@ -111,6 +114,10 @@
       color: rgba(255,255,255,0.85) !important;
     }
     .btn-cv-ghost:hover { background: rgba(255,255,255,0.1) !important; }
+    .language-switch { display:flex; justify-content:center; gap:6px; margin:14px auto 0; }
+    .language-switch button { border:1px solid rgba(255,255,255,.35); border-radius:4px; background:transparent; color:#fff; padding:4px 9px; font:500 11px "IBM Plex Mono",monospace; cursor:pointer; }
+    .language-switch button[aria-pressed="true"] { background:var(--accent-color); border-color:var(--accent-color); }
+    .language-switch button:focus-visible { outline:2px solid #fff; outline-offset:3px; }
   </style>
 </head>
 
@@ -129,10 +136,14 @@
     </a>
 
     <div class="social-links text-center">
-      <a href="https://github.com/Ogoun09gerbad" target="_blank" title="GitHub"><i class="bi bi-github"></i></a>
-      <a href="https://www.linkedin.com/in/gerogounchi2000" target="_blank" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
+      <a href="https://github.com/Ogoun09gerbad" target="_blank" rel="noopener noreferrer" title="GitHub"><i class="bi bi-github"></i></a>
+      <a href="https://www.linkedin.com/in/gerogounchi2000/" target="_blank" rel="noopener noreferrer" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
       <a href="mailto:ogounchigeraud@gmail.com" title="Email"><i class="bi bi-envelope"></i></a>
-      <a href="CV_Geraud.pdf" target="_blank" title="Download CV"><i class="bi bi-file-earmark-person"></i></a>
+      <a href="CV_Geraud.pdf" target="_blank" rel="noopener noreferrer" title="Download CV"><i class="bi bi-file-earmark-person"></i></a>
+    </div>
+    <div class="language-switch" role="group" aria-label="Language">
+      <button type="button" data-language="en" aria-label="Set language to English" aria-pressed="true">EN</button>
+      <button type="button" data-language="fr" aria-label="Set language to French" aria-pressed="false">FR</button>
     </div>
 
     <nav id="navmenu" class="navmenu">
@@ -142,6 +153,7 @@
         <li><a href="#skills">              <i class="bi bi-code-slash navicon"></i>Skills</a></li>
         <li><a href="#resume">              <i class="bi bi-file-earmark-text navicon"></i>Resume</a></li>
         <li><a href="#portfolio">           <i class="bi bi-images navicon"></i>Projects</a></li>
+        <li><a href="#research">             <i class="bi bi-journal-text navicon"></i>Research</a></li>
         <li><a href="#contact">             <i class="bi bi-envelope navicon"></i>Contact</a></li>
       </ul>
     </nav>
@@ -154,9 +166,9 @@
       <img src="assets/img/hero-bg.jpg" alt="" data-aos="fade-in">
       <div class="container" data-aos="fade-up" data-aos-delay="100">
         <h2>Géraud Badélé Ogounchi</h2>
-        <p>I'm a <span class="typed" data-typed-items="Data Scientist,ML Engineer,AI Researcher,Mathematician">Data Scientist</span><span class="typed-cursor typed-cursor--blink" aria-hidden="true"></span></p>
+        <p>I'm a <span class="typed" data-typed-items="Data Scientist,AI Researcher,ML Engineer,Mathematical Modeler">Data Scientist</span><span class="typed-cursor typed-cursor--blink" aria-hidden="true"></span></p>
         <div class="mt-4 d-flex flex-wrap gap-3" data-aos="fade-up" data-aos-delay="200">
-          <a href="CV_Geraud.pdf" target="_blank" class="btn-cv"><i class="bi bi-download"></i>Download CV</a>
+          <a href="CV_Geraud.pdf" target="_blank" rel="noopener noreferrer" class="btn-cv"><i class="bi bi-download"></i>Download CV</a>
           <a href="#portfolio" class="btn-cv btn-cv-ghost">View Projects</a>
         </div>
       </div>
@@ -166,7 +178,7 @@
     <section id="about" class="about section">
       <div class="container section-title" data-aos="fade-up">
         <h2>About</h2>
-        <p>Master's in Data Science at AIMS Senegal  building AI at the intersection of rigorous mathematics and real-world impact.</p>
+        <p>Master's student in Data Science at AIMS Senegal, building practical AI at the intersection of rigorous mathematics and real-world impact.</p>
       </div>
 
       <div class="container" data-aos="fade-up" data-aos-delay="100">
@@ -179,9 +191,10 @@
 
           <div class="col-lg-8 content">
             <p class="about-lead">
-              Dual-master's graduate in Mathematics and Data Science with hands-on experience
-              in Computer Vision, environmental optimization, and statistical modeling 
-              actively seeking research internships and applied AI roles in international teams.
+              I am a Master's student in Data Science at AIMS Senegal with a background in mathematics,
+              statistics and machine learning. My work focuses on practical AI for NLP, speech recognition,
+              clinical intelligence and local-language technologies. I apply machine learning and mathematical
+              modeling to real-world problems in Africa and am seeking an internship, research project or PhD.
             </p>
 
             <div class="row gy-1 mb-4">
@@ -190,14 +203,14 @@
                   <i class="bi bi-mortarboard"></i>
                   <div>
                     <span class="about-meta-label">Degree</span>
-                    <span class="about-meta-value">Master's in Data Science  AIMS Senegal</span>
+                    <span class="about-meta-value">Master's in Data Science / ML / Statistics, AIMS Senegal</span>
                   </div>
                 </div>
                 <div class="about-meta-row">
                   <i class="bi bi-geo-alt"></i>
                   <div>
                     <span class="about-meta-label">Location</span>
-                    <span class="about-meta-value">M'bour, Senegal</span>
+                    <span class="about-meta-value">Lomé, Togo</span>
                   </div>
                 </div>
                 <div class="about-meta-row">
@@ -220,20 +233,20 @@
                   <i class="bi bi-github"></i>
                   <div>
                     <span class="about-meta-label">GitHub</span>
-                    <span class="about-meta-value"><a href="https://github.com/Ogoun09gerbad" target="_blank">Ogoun09gerbad</a></span>
+                    <span class="about-meta-value"><a href="https://github.com/Ogoun09gerbad" target="_blank" rel="noopener noreferrer">Ogoun09gerbad</a></span>
                   </div>
                 </div>
                 <div class="about-meta-row">
                   <i class="bi bi-briefcase"></i>
                   <div>
                     <span class="about-meta-label">Status</span>
-                    <span class="about-meta-value status-open">Open to Internship / Full-Time</span>
+                    <span class="about-meta-value status-open">Open to internships, research and PhD opportunities</span>
                   </div>
                 </div>
               </div>
             </div>
 
-            <a href="CV_Geraud.pdf" target="_blank" class="btn-cv">
+            <a href="CV_Geraud.pdf" target="_blank" rel="noopener noreferrer" class="btn-cv">
               <i class="bi bi-download"></i>Download CV
             </a>
           </div>
@@ -345,10 +358,10 @@
             <h3 class="resume-title">Education</h3>
 
             <div class="resume-item">
-              <h4>Master's in Data Science</h4>
+              <h4>Master's in Data Science / Machine Learning / Statistics</h4>
               <h5>2025 – Present</h5>
               <p><em>African Institute for Mathematical Sciences (AIMS) — Senegal</em></p>
-              <p>Africa's most selective post-graduate mathematics research institute. Statistical modeling, deep learning, and applied ML at scale.</p>
+              <p>Mbour, Senegal. Statistical modeling, deep learning and applied machine learning.</p>
             </div>
 
             <div class="resume-item">
@@ -357,6 +370,12 @@
               <p><em>Institute of Mathematics and Physical Sciences (IMSP) — Benin</em></p>
               <p>Thesis: asymptotic behavior of the Heat Equation in ℝ<sup>N</sup> — convergence theory with direct links to score-based generative models.</p>
             </div>
+
+            <div class="resume-item">
+              <h4>Bachelor's in Mathematics &amp; Computer Science</h4>
+              <h5>2021 – 2022</h5>
+              <p><em>Institution to be completed — Benin</em></p>
+            </div>
           </div>
 
           <!-- Experience -->
@@ -364,17 +383,25 @@
             <h3 class="resume-title">Experience</h3>
 
             <div class="resume-item">
-              <h4>Organizer — Brain Tumor MRI Classification Challenge</h4>
-              <h5>2025</h5>
-              <p><em>AIMS Senegal</em></p>
-              <p>End-to-end ML competition pipeline with GitHub Actions CI/CD and live leaderboard. EfficientNet-B0 baseline: ~92% accuracy on 7,023 MRI images (4 classes).</p>
+              <h4>AI / Data Science Intern</h4>
+              <h5>July 2026 – Present</h5>
+              <p><em>Togo AI Lab</em></p>
+              <p>Building a clinical intelligence pipeline for transcription, medical-document OCR, normalization and medical named-entity extraction. 52/52 unique documents processed successfully.</p>
             </div>
 
             <div class="resume-item">
-              <h4>Research &amp; Statistics Intern</h4>
-              <h5>2024</h5>
-              <p><em>CaSEG — Cabinet de Recherche et d'Études Statistiques, Togo</em></p>
-              <p>Statistical models for economic development analysis applied to SMEs. Research reports delivered to institutional stakeholders.</p>
+              <h4>Data Science Intern</h4>
+              <h5>August – September 2024</h5>
+              <p><em>CaSEG Togo</em></p>
+              <p>Prepared data, performed exploratory analysis and built classification models for tax-fraud detection using R and LightGBM.</p>
+            </div>
+
+            <div class="resume-item">
+              <h4>Mathematics Teacher</h4>
+              <h5>September 2022 – Present</h5>
+              <p><em>Schools in Benin</em></p>
+              <p>Teaching and mentoring in mathematics, LaTeX and structured problem solving.</p>
+            </div>
             </div>
           </div>
 
@@ -384,8 +411,34 @@
         <div class="row" data-aos="fade-up" data-aos-delay="300">
           <div class="col-12 text-center resume-cta">
             <p class="resume-cta-label">Full details — education, experience &amp; certifications</p>
-            <a href="CV_Geraud.pdf" target="_blank" class="btn-cv"><i class="bi bi-download"></i>Download CV</a>
+            <a href="CV_Geraud.pdf" target="_blank" rel="noopener noreferrer" class="btn-cv"><i class="bi bi-download"></i>Download CV</a>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════ RESEARCH ══════════ -->
+    <section id="research" class="research section">
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Research &amp; Achievements</h2>
+        <p>Academic work and research directions connecting mathematical foundations with responsible AI.</p>
+      </div>
+      <div class="container" data-aos="fade-up">
+        <div class="row gy-4">
+          <div class="col-lg-4"><div class="info-wrap p-4 h-100">
+            <h3>MIORPA Oxford Placement 2026</h3>
+            <p>Selected for the project <em>Holographic Krylov Complexity from Gravity</em> at the University of Oxford.</p>
+          </div></div>
+          <div class="col-lg-4"><div class="info-wrap p-4 h-100">
+            <h3>IMSP Master's Thesis</h3>
+            <p><em>Long-time asymptotics of the heat equation in R<sup>N</sup> via Fourier analysis</em>, including convergence toward a Gaussian profile and convergence rates.</p>
+            <a href="Master_Thesis_Geraud.pdf" target="_blank" rel="noopener noreferrer">Read the thesis PDF</a>
+          </div></div>
+          <div class="col-lg-4"><div class="info-wrap p-4 h-100">
+            <h3>Research interests</h3>
+            <p>NLP, retrieval-augmented generation, speech recognition, clinical AI and local-language technologies.</p>
+            <p class="mb-0"><strong>Certification:</strong> Prompt Engineering / Generative AI (2026). Provider and link to be added.</p>
+          </div></div>
         </div>
       </div>
     </section>
@@ -394,7 +447,7 @@
     <section id="portfolio" class="portfolio section light-background">
       <div class="container section-title" data-aos="fade-up">
         <h2>Projects</h2>
-        <p>AI systems and research work — each with measurable outcomes and public code.</p>
+        <p>Selected AI systems and research projects with measurable outcomes. Links are added only when publicly confirmed.</p>
       </div>
 
       <div class="container">
@@ -408,6 +461,52 @@
           </ul>
 
           <div class="row gy-4 isotope-container" data-aos="fade-up" data-aos-delay="200">
+
+            <!-- Priority projects -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-ai filter-professional">
+              <div class="pcard"><div class="pcard-visual pv-brain"><i class="bi bi-heart-pulse pcard-bg-icon"></i><span class="pcard-cat">Clinical AI · 2026</span></div>
+                <div class="pcard-body"><h3 class="pcard-title">Clinical Intelligence System</h3><p class="pcard-desc">Togo AI Lab pipeline for clinical transcription, medical-document OCR, normalization and medical NER. 52/52 unique documents processed successfully.</p>
+                  <div class="pcard-tags"><span class="pcard-tag">Python / FastAPI</span><span class="pcard-tag">Faster-Whisper</span><span class="pcard-tag">Ollama / Qwen2.5-VL</span><span class="pcard-tag">OpenMRS / FHIR</span><span class="pcard-tag">Docker</span></div>
+                  <div class="pcard-actions"><span class="pcard-btn pcard-btn-more">Links coming soon</span></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-ai filter-research">
+              <div class="pcard"><div class="pcard-visual pv-streamlit"><i class="bi bi-mic pcard-bg-icon"></i><span class="pcard-cat">Speech AI · 2026</span></div>
+                <div class="pcard-body"><h3 class="pcard-title">French Medical Speech Recognition</h3><p class="pcard-desc">Nemotron-based medical ASR: 1,428 training examples (3.29 h), 372 validation examples (0.83 h), and 570 medical recordings for evaluation.</p>
+                  <div class="pcard-tags"><span class="pcard-tag">NVIDIA Nemotron</span><span class="pcard-tag">ASR</span><span class="pcard-tag">CUDA / PyTorch</span><span class="pcard-tag">WER / CER</span></div>
+                  <div class="pcard-actions"><span class="pcard-btn pcard-btn-more">Links coming soon</span></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-ai filter-research">
+              <div class="pcard"><div class="pcard-visual pv-air"><i class="bi bi-shield-check pcard-bg-icon"></i><span class="pcard-cat">NLP · 2026</span></div>
+                <div class="pcard-body"><h3 class="pcard-title">Fake News Detection with NLP</h3><p class="pcard-desc">WELFake benchmark with 72,134 articles: TF-IDF + Logistic Regression reached F1 95.77%; LSTM reached F1 94.01%. DistilBERT and Gradio were also explored.</p>
+                  <div class="pcard-tags"><span class="pcard-tag">TF-IDF</span><span class="pcard-tag">Logistic Regression</span><span class="pcard-tag">LSTM</span><span class="pcard-tag">DistilBERT / Gradio</span></div>
+                  <div class="pcard-actions"><span class="pcard-btn pcard-btn-more">Links coming soon</span></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-research">
+              <div class="pcard"><div class="pcard-visual pv-portopt"><i class="bi bi-search pcard-bg-icon"></i><span class="pcard-cat">RAG · 2026</span></div>
+                <div class="pcard-body"><h3 class="pcard-title">RAG for Scientific Documents</h3><p class="pcard-desc">Retrieval-augmented generation over 120 arXiv articles. Groundedness improved from 0.072 without RAG to 0.320 with RAG.</p>
+                  <div class="pcard-tags"><span class="pcard-tag">LangChain</span><span class="pcard-tag">FAISS / ChromaDB</span><span class="pcard-tag">Embeddings</span><span class="pcard-tag">LLM / Gradio</span></div>
+                  <div class="pcard-actions"><span class="pcard-btn pcard-btn-more">Links coming soon</span></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-ai filter-research">
+              <div class="pcard"><div class="pcard-visual pv-dlcomp"><i class="bi bi-translate pcard-bg-icon"></i><span class="pcard-cat">Local Language AI · 2026</span></div>
+                <div class="pcard-body"><h3 class="pcard-title">iLearning SignAI</h3><p class="pcard-desc">Prototype for sign transcription, translation, generation and document search using multilingual speech, translation and retrieval components.</p>
+                  <div class="pcard-tags"><span class="pcard-tag">Whisper</span><span class="pcard-tag">NLLB-200</span><span class="pcard-tag">RAG / ChromaDB</span><span class="pcard-tag">TFLite</span></div>
+                  <div class="pcard-actions"><span class="pcard-btn pcard-btn-more">Links coming soon</span></div>
+                </div>
+              </div>
+            </div>
 
             <!-- 1 · Brain Tumor MRI -->
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-ai">
@@ -430,8 +529,8 @@
                     <span class="pcard-tag">Medical AI</span>
                   </div>
                   <div class="pcard-actions">
-                    <a href="https://github.com/Ogoun09gerbad/brain-tumor-mri-challenge" target="_blank" class="pcard-btn pcard-btn-gh"><i class="bi bi-github"></i>GitHub</a>
-                    <a href="https://github.com/Ogoun09gerbad/brain-tumor-mri-challenge" target="_blank" class="pcard-btn pcard-btn-more">View More <i class="bi bi-arrow-right"></i></a>
+                    <a href="https://github.com/Ogoun09gerbad/brain-tumor-mri-challenge" target="_blank" rel="noopener noreferrer" class="pcard-btn pcard-btn-gh"><i class="bi bi-github"></i>GitHub</a>
+                    <a href="https://github.com/Ogoun09gerbad/brain-tumor-mri-challenge" target="_blank" rel="noopener noreferrer" class="pcard-btn pcard-btn-more">View More <i class="bi bi-arrow-right"></i></a>
                   </div>
                 </div>
               </div>
@@ -457,8 +556,8 @@
                     <span class="pcard-tag">Python</span>
                   </div>
                   <div class="pcard-actions">
-                    <a href="https://github.com/Ogoun09gerbad/ENVIRONMENTAL-HEALTH-IN-A-SMART-CITIES-AIR-QUALITY-FORECASTING-AND-OPTIMAL-SENSOR-PLACEMENT-CITY" target="_blank" class="pcard-btn pcard-btn-gh"><i class="bi bi-github"></i>GitHub</a>
-                    <a href="https://github.com/Ogoun09gerbad/ENVIRONMENTAL-HEALTH-IN-A-SMART-CITIES-AIR-QUALITY-FORECASTING-AND-OPTIMAL-SENSOR-PLACEMENT-CITY" target="_blank" class="pcard-btn pcard-btn-more">View More <i class="bi bi-arrow-right"></i></a>
+                    <a href="https://github.com/Ogoun09gerbad/ENVIRONMENTAL-HEALTH-IN-A-SMART-CITIES-AIR-QUALITY-FORECASTING-AND-OPTIMAL-SENSOR-PLACEMENT-CITY" target="_blank" rel="noopener noreferrer" class="pcard-btn pcard-btn-gh"><i class="bi bi-github"></i>GitHub</a>
+                    <a href="https://github.com/Ogoun09gerbad/ENVIRONMENTAL-HEALTH-IN-A-SMART-CITIES-AIR-QUALITY-FORECASTING-AND-OPTIMAL-SENSOR-PLACEMENT-CITY" target="_blank" rel="noopener noreferrer" class="pcard-btn pcard-btn-more">View More <i class="bi bi-arrow-right"></i></a>
                   </div>
                 </div>
               </div>
@@ -485,8 +584,8 @@
                     <span class="pcard-tag">yFinance</span>
                   </div>
                   <div class="pcard-actions">
-                    <a href="https://github.com/Ogoun09gerbad/portfolio-optimization" target="_blank" class="pcard-btn pcard-btn-gh"><i class="bi bi-github"></i>GitHub</a>
-                    <a href="https://github.com/Ogoun09gerbad/portfolio-optimization" target="_blank" class="pcard-btn pcard-btn-more">View More <i class="bi bi-arrow-right"></i></a>
+                    <a href="https://github.com/Ogoun09gerbad/portfolio-optimization" target="_blank" rel="noopener noreferrer" class="pcard-btn pcard-btn-gh"><i class="bi bi-github"></i>GitHub</a>
+                    <a href="https://github.com/Ogoun09gerbad/portfolio-optimization" target="_blank" rel="noopener noreferrer" class="pcard-btn pcard-btn-more">View More <i class="bi bi-arrow-right"></i></a>
                   </div>
                 </div>
               </div>
@@ -512,9 +611,9 @@
                     <span class="pcard-tag">Deployed</span>
                   </div>
                   <div class="pcard-actions">
-                    <a href="https://github.com/Ogoun09gerbad/interactive-data-dashboard" target="_blank" class="pcard-btn pcard-btn-gh"><i class="bi bi-github"></i>GitHub</a>
-                    <a href="https://data-collection-real-time.streamlit.app/" target="_blank" class="pcard-btn pcard-btn-demo"><i class="bi bi-play-fill"></i>Live Demo</a>
-                    <a href="https://data-collection-real-time.streamlit.app/" target="_blank" class="pcard-btn pcard-btn-more">View More <i class="bi bi-arrow-right"></i></a>
+                    <a href="https://github.com/Ogoun09gerbad/interactive-data-dashboard" target="_blank" rel="noopener noreferrer" class="pcard-btn pcard-btn-gh"><i class="bi bi-github"></i>GitHub</a>
+                    <a href="https://data-collection-real-time.streamlit.app/" target="_blank" rel="noopener noreferrer" class="pcard-btn pcard-btn-demo"><i class="bi bi-play-fill"></i>Live Demo</a>
+                    <a href="https://data-collection-real-time.streamlit.app/" target="_blank" rel="noopener noreferrer" class="pcard-btn pcard-btn-more">View More <i class="bi bi-arrow-right"></i></a>
                   </div>
                 </div>
               </div>
@@ -540,8 +639,8 @@
                     <span class="pcard-tag">IMSP Benin</span>
                   </div>
                   <div class="pcard-actions">
-                    <a href="Master_Thesis_Geraud.pdf" target="_blank" class="pcard-btn pcard-btn-pdf"><i class="bi bi-file-earmark-pdf"></i>Read PDF</a>
-                    <a href="Master_Thesis_Geraud.pdf" target="_blank" class="pcard-btn pcard-btn-more">View More <i class="bi bi-arrow-right"></i></a>
+                    <a href="Master_Thesis_Geraud.pdf" target="_blank" rel="noopener noreferrer" class="pcard-btn pcard-btn-pdf"><i class="bi bi-file-earmark-pdf"></i>Read PDF</a>
+                    <a href="Master_Thesis_Geraud.pdf" target="_blank" rel="noopener noreferrer" class="pcard-btn pcard-btn-more">View More <i class="bi bi-arrow-right"></i></a>
                   </div>
                 </div>
               </div>
@@ -567,8 +666,8 @@
                     <span class="pcard-tag">Togo</span>
                   </div>
                   <div class="pcard-actions">
-                    <a href="Projet_CaSEG.pdf" target="_blank" class="pcard-btn pcard-btn-pdf"><i class="bi bi-file-earmark-pdf"></i>Read PDF</a>
-                    <a href="Projet_CaSEG.pdf" target="_blank" class="pcard-btn pcard-btn-more">View More <i class="bi bi-arrow-right"></i></a>
+                    <a href="Projet_CaSEG.pdf" target="_blank" rel="noopener noreferrer" class="pcard-btn pcard-btn-pdf"><i class="bi bi-file-earmark-pdf"></i>Read PDF</a>
+                    <a href="Projet_CaSEG.pdf" target="_blank" rel="noopener noreferrer" class="pcard-btn pcard-btn-more">View More <i class="bi bi-arrow-right"></i></a>
                   </div>
                 </div>
               </div>
@@ -594,8 +693,8 @@
                     <span class="pcard-tag">Applied Math</span>
                   </div>
                   <div class="pcard-actions">
-                    <a href="Graph_Theory.pdf" target="_blank" class="pcard-btn pcard-btn-pdf"><i class="bi bi-file-earmark-pdf"></i>Read PDF</a>
-                    <a href="Graph_Theory.pdf" target="_blank" class="pcard-btn pcard-btn-more">View More <i class="bi bi-arrow-right"></i></a>
+                    <a href="Graph_Theory.pdf" target="_blank" rel="noopener noreferrer" class="pcard-btn pcard-btn-pdf"><i class="bi bi-file-earmark-pdf"></i>Read PDF</a>
+                    <a href="Graph_Theory.pdf" target="_blank" rel="noopener noreferrer" class="pcard-btn pcard-btn-more">View More <i class="bi bi-arrow-right"></i></a>
                   </div>
                 </div>
               </div>
@@ -621,8 +720,8 @@
                     <span class="pcard-tag">Python</span>
                   </div>
                   <div class="pcard-actions">
-                    <a href="https://github.com/Ogoun09gerbad/Real-time-traffic-detection" target="_blank" class="pcard-btn pcard-btn-gh"><i class="bi bi-github"></i>GitHub</a>
-                    <a href="https://github.com/Ogoun09gerbad/Real-time-traffic-detection" target="_blank" class="pcard-btn pcard-btn-more">View More <i class="bi bi-arrow-right"></i></a>
+                    <a href="https://github.com/Ogoun09gerbad/Real-time-traffic-detection" target="_blank" rel="noopener noreferrer" class="pcard-btn pcard-btn-gh"><i class="bi bi-github"></i>GitHub</a>
+                    <a href="https://github.com/Ogoun09gerbad/Real-time-traffic-detection" target="_blank" rel="noopener noreferrer" class="pcard-btn pcard-btn-more">View More <i class="bi bi-arrow-right"></i></a>
                   </div>
                 </div>
               </div>
@@ -648,8 +747,8 @@
                     <span class="pcard-tag">Architecture</span>
                   </div>
                   <div class="pcard-actions">
-                    <a href="https://github.com/Ogoun09gerbad/object-detection-pytorch-tensorflow" target="_blank" class="pcard-btn pcard-btn-gh"><i class="bi bi-github"></i>GitHub</a>
-                    <a href="https://github.com/Ogoun09gerbad/object-detection-pytorch-tensorflow" target="_blank" class="pcard-btn pcard-btn-more">View More <i class="bi bi-arrow-right"></i></a>
+                    <a href="https://github.com/Ogoun09gerbad/object-detection-pytorch-tensorflow" target="_blank" rel="noopener noreferrer" class="pcard-btn pcard-btn-gh"><i class="bi bi-github"></i>GitHub</a>
+                    <a href="https://github.com/Ogoun09gerbad/object-detection-pytorch-tensorflow" target="_blank" rel="noopener noreferrer" class="pcard-btn pcard-btn-more">View More <i class="bi bi-arrow-right"></i></a>
                   </div>
                 </div>
               </div>
@@ -675,8 +774,8 @@
                     <span class="pcard-tag">Notebooks</span>
                   </div>
                   <div class="pcard-actions">
-                    <a href="https://github.com/Ogoun09gerbad/DeepLearningCompetition" target="_blank" class="pcard-btn pcard-btn-gh"><i class="bi bi-github"></i>GitHub</a>
-                    <a href="https://github.com/Ogoun09gerbad/DeepLearningCompetition" target="_blank" class="pcard-btn pcard-btn-more">View More <i class="bi bi-arrow-right"></i></a>
+                    <a href="https://github.com/Ogoun09gerbad/DeepLearningCompetition" target="_blank" rel="noopener noreferrer" class="pcard-btn pcard-btn-gh"><i class="bi bi-github"></i>GitHub</a>
+                    <a href="https://github.com/Ogoun09gerbad/DeepLearningCompetition" target="_blank" rel="noopener noreferrer" class="pcard-btn pcard-btn-more">View More <i class="bi bi-arrow-right"></i></a>
                   </div>
                 </div>
               </div>
@@ -711,21 +810,21 @@
                 <i class="bi bi-linkedin flex-shrink-0"></i>
                 <div>
                   <h3>LinkedIn</h3>
-                  <p><a href="https://www.linkedin.com/in/gerogounchi2000" target="_blank">linkedin.com/in/gerogounchi2000</a></p>
+                  <p><a href="https://www.linkedin.com/in/gerogounchi2000/" target="_blank" rel="noopener noreferrer">linkedin.com/in/gerogounchi2000</a></p>
                 </div>
               </div>
               <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="400">
                 <i class="bi bi-github flex-shrink-0"></i>
                 <div>
                   <h3>GitHub</h3>
-                  <p><a href="https://github.com/Ogoun09gerbad" target="_blank">github.com/Ogoun09gerbad</a></p>
+                  <p><a href="https://github.com/Ogoun09gerbad" target="_blank" rel="noopener noreferrer">github.com/Ogoun09gerbad</a></p>
                 </div>
               </div>
               <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="500">
                 <i class="bi bi-geo-alt flex-shrink-0"></i>
                 <div>
                   <h3>Location</h3>
-                  <p>M'bour, Senegal  open to remote &amp; international opportunities</p>
+                  <p>Lomé, Togo — open to national and international mobility, remote &amp; on-site opportunities</p>
                 </div>
               </div>
             </div>
@@ -770,7 +869,7 @@
   <footer id="footer" class="footer position-relative light-background">
     <div class="container">
       <div class="copyright text-center">
-        <p>© 2025 <strong>Géraud Badélé Ogounchi</strong>  All Rights Reserved</p>
+        <p>© 2026 <strong>Géraud Badélé Ogounchi</strong>  All Rights Reserved</p>
       </div>
     </div>
   </footer>
@@ -790,6 +889,7 @@
   <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
   <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
   <script src="assets/js/main.js"></script>
+  <script src="assets/js/i18n.js"></script>
 
   <script>
     const form = document.getElementById('contact-form');
@@ -799,6 +899,9 @@
       const error   = document.getElementById('form-error');
       const success = document.getElementById('form-success');
       const btn     = document.getElementById('form-submit');
+      const isFrench = document.documentElement.lang === 'fr';
+      loading.textContent = isFrench ? 'Envoi en cours…' : 'Sending…';
+      success.textContent = isFrench ? 'Message envoyé, merci !' : 'Message sent — thank you!';
       loading.style.display = 'block';
       error.style.display   = 'none';
       success.style.display = 'none';
@@ -816,11 +919,11 @@
           const data = await response.json();
           error.textContent = data.errors
             ? data.errors.map(e => e.message).join(', ')
-            : 'Sending failed. Please try again.';
+            : (isFrench ? 'Échec de l’envoi. Veuillez réessayer.' : 'Sending failed. Please try again.');
           error.style.display = 'block';
         }
       } catch(err) {
-        error.textContent = 'Network error. Please try again later.';
+        error.textContent = isFrench ? 'Erreur réseau. Veuillez réessayer plus tard.' : 'Network error. Please try again later.';
         error.style.display = 'block';
       }
       loading.style.display = 'none';

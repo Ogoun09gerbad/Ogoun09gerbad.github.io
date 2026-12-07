@@ -94,15 +94,19 @@
    */
   const selectTyped = document.querySelector('.typed');
   if (selectTyped) {
-    let typed_strings = selectTyped.getAttribute('data-typed-items');
-    typed_strings = typed_strings.split(',');
-    new Typed('.typed', {
-      strings: typed_strings,
-      loop: true,
-      typeSpeed: 100,
-      backSpeed: 50,
-      backDelay: 2000
-    });
+    function refreshTyped() {
+      if (window.portfolioTyped) window.portfolioTyped.destroy();
+      const typedStrings = selectTyped.getAttribute('data-typed-items').split(',');
+      window.portfolioTyped = new Typed('.typed', {
+        strings: typedStrings,
+        loop: true,
+        typeSpeed: 100,
+        backSpeed: 50,
+        backDelay: 2000
+      });
+    }
+    refreshTyped();
+    document.addEventListener('portfolio:language-change', refreshTyped);
   }
 
   /**
