@@ -16,6 +16,7 @@ a{color:inherit;text-underline-offset:.2em}button,input,textarea{font:inherit;co
 /* Mode switch */
 .switch{position:fixed;right:18px;bottom:18px;z-index:20}
 .switch summary{list-style:none;width:46px;height:46px;display:grid;place-items:center;background:var(--green);color:#faf8f2;border:1px solid #ffffff55;border-radius:2px;cursor:pointer}
+.switch svg{width:20px;height:20px}
 .switch summary::-webkit-details-marker{display:none}
 .switch nav{position:absolute;right:0;bottom:54px;background:var(--paper);border:1px solid var(--line);box-shadow:var(--shadow);width:170px}
 .switch a{display:block;padding:10px 16px;color:var(--ink);text-decoration:none;font:19px var(--head)}.switch a:hover{background:var(--side);color:var(--green)}
