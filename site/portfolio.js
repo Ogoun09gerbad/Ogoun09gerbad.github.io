@@ -18,7 +18,7 @@ $('pick').onclick = e => { const k = e.target.dataset.k; if (k) { show(k); $('pi
 
 const line = r => `<div class="line"><div class="y">${r.y}</div><div class="x"><h3>${r.t}</h3><p class="w">${r.w}</p>${r.d ? `<p class="d">${r.d}</p>` : ''}</div></div>`;
 put('jobs', DATA.jobs, line); put('studies', DATA.studies, line);
-const frame = ([f, alt]) => `<figure class="pol ${/poster/.test(f) ? 'fit' : /challenge|training/.test(f) ? 'tall' : ''}"><a href="${f}"><img src="${f}" alt="${alt}" loading="lazy"></a></figure>`;
+const frame = ([f, alt]) => `<figure class="pol ${/poster|strategy/.test(f) ? 'fit' : /challenge|training/.test(f) ? 'tall' : ''}"><a href="${f}"><img src="${f}" alt="${alt}" loading="lazy"></a></figure>`;
 put('momlist', DATA.moments, m => `<article class="mom"><div class="pics">${m.i.map(frame).join('')}</div><div><p class="kind" style="margin:0">${m.k}, ${m.y}</p><h3 style="font-size:32px">${m.t}</h3><p class="green">${m.w}</p><p class="soft">${m.d}</p>${m.u ? links([['Notes and notebooks', m.u]]) : ''}</div></article>`);
 put('papers', DATA.papers, p => `<article class="res"><div class="y">${p.y}</div><div><h3>${p.t}</h3><p class="w">${p.w}</p><p class="d">${p.d}</p></div>${links(p.l)}</article>`);
 
