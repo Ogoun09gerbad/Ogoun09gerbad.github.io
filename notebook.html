@@ -6,17 +6,17 @@
 <meta name="description" content="Three live simulations from Géraud Ogounchi's work: the heat equation, delta hedging with transaction costs, and a stochastic epidemic.">
 <link rel="icon" href="assets/img/favicon.png?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,400..800;1,400..700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Crimson+Pro:wght@400..600&family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=JetBrains+Mono:wght@400;600&display=swap">
 <link rel="stylesheet" href="site/site.css">
 <style>
 main{max-width:980px;margin:auto;padding:28px 20px 80px}
-.lab h1{font-size:clamp(30px,4vw,44px);line-height:1.1;margin-top:32px}
-section{margin-top:64px}section h2{font-size:26px}section>p{margin-top:8px;max-width:62ch;color:var(--soft)}
+.lab h1{font-size:clamp(38px,5vw,56px);line-height:1.05;margin-top:32px}
+section{margin-top:64px}section h2{font-size:32px}section>p{margin-top:8px;max-width:62ch;color:var(--soft)}
 .cell{margin-top:20px;border:1px solid var(--line);background:var(--paper);box-shadow:var(--shadow)}
-pre{margin:0;padding:18px;background:var(--ink);color:#ffffff;font:15px/1.6 var(--mono);overflow-x:auto}pre b{color:#a9bdf0;font-weight:600}
+pre{margin:0;padding:18px;background:var(--ink);color:#f4efe3;font:15px/1.6 var(--mono);overflow-x:auto}pre b{color:#b9dcae;font-weight:600}
 .ctl{display:flex;flex-wrap:wrap;gap:12px 32px;align-items:end;padding:16px 18px;background:var(--side)}
-.ctl label{flex:1 1 200px}.ctl input{width:100%;height:32px;accent-color:var(--accent);margin:0}
-svg{display:block;width:100%;height:300px}svg text{font:14px var(--body);fill:var(--ink)}
+.ctl label{flex:1 1 200px}.ctl input{width:100%;height:32px;accent-color:var(--green);margin:0}
+svg{display:block;width:100%;height:300px}svg text{font:16px var(--body);fill:var(--ink)}
 .out{padding:4px 18px 18px}
 .ask{display:flex;gap:10px;padding:14px 18px;background:var(--side)}.ask input{flex:1;font:16px var(--mono);padding:10px;border:1px solid var(--line);background:#fff}
 #log{padding:18px;min-height:120px}#log li{padding:8px 0}
@@ -24,7 +24,7 @@ svg{display:block;width:100%;height:300px}svg text{font:14px var(--body);fill:va
 </head>
 <body>
 <main class="lab">
-<a class="label" href="portfolio.html">← Back to the portfolio</a>
+<a class="hand" href="portfolio.html">← Back to the portfolio</a>
 <h1>My work, as experiments you can run</h1>
 <p class="lead">Three small simulations of subjects I have studied. Change a value and the result is computed again. The Python shows the idea; your browser runs the same model in JavaScript.</p>
 
