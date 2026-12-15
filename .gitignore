@@ -1,3 +1,9 @@
 # Private application files: never publish
 Trend_Camia/
 .DS_Store
+# Original photos and meeting screenshots: only site/photos is published
+/*_MG_*.jpg
+/PXL_*
+/Screenshot*
+/Capture*
+/WhatsApp*

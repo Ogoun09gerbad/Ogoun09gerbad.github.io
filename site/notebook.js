@@ -1,11 +1,11 @@
 {
-const $ = id => document.getElementById(id), B = 268, PLUM = '#1b0a2a', HOT = '#c02a45', PALE = '#e9a99d';
+const $ = id => document.getElementById(id), B = 268, PLUM = '#2c2820', HOT = '#2d5a3d', PALE = '#a9c4ae';
 const erf = x => { const a = Math.abs(x), t = 1 / (1 + .3275911 * a), y = 1 - ((((1.061405429 * t - 1.453152027) * t + 1.421413741) * t - .284496736) * t + .254829592) * t * Math.exp(-a * a); return x < 0 ? -y : y; };
 const N = x => (1 + erf(x / Math.SQRT2)) / 2;
 // Seeded generator: moving a slider compares the same random numbers.
 const rng = s => () => { s = s + 0x6D2B79F5 | 0; let t = Math.imul(s ^ s >>> 15, 1 | s); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
 const path = (xs, ys) => xs.map((x, i) => (i ? 'L' : 'M') + x.toFixed(1) + ' ' + ys[i].toFixed(1)).join('');
-const axis = (w, ticks) => `<path d="M0 ${B}H${w}" stroke="#b9aabd"/>` + ticks.map(([x, l]) => `<text x="${x}" y="${B + 20}" text-anchor="middle">${l}</text>`).join('');
+const axis = (w, ticks) => `<path d="M0 ${B}H${w}" stroke="#c9bfa9"/>` + ticks.map(([x, l]) => `<text x="${x}" y="${B + 20}" text-anchor="middle">${l}</text>`).join('');
 const minus = x => x.toFixed(2).replace('-', '−');
 
 // 1. Exact solution: each block is a difference of error functions.

@@ -12,72 +12,36 @@
 <meta property="og:image" content="https://ogoun09gerbad.github.io/photo.jpeg"><meta name="twitter:card" content="summary">
 <link rel="icon" href="assets/img/favicon.png"><link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Crimson+Pro:wght@400..600&family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=JetBrains+Mono:wght@400&display=swap">
 <link rel="stylesheet" href="site/site.css">
+<style>
+.wrap{max-width:1130px;margin:auto;padding:24px 20px;min-height:100vh;display:flex;flex-direction:column}
+.top,.end{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px 20px}.top b{font:600 22px var(--head)}.top a{margin-left:18px;display:inline-flex;min-height:44px;align-items:center}
+.ask{text-align:center;margin:clamp(20px,4vw,44px) auto 36px;max-width:780px}.ask h1{font-size:clamp(40px,5.4vw,66px);line-height:1.05;font-weight:500;letter-spacing:-.02em;margin:8px 0 16px}.ask em{color:var(--green)}
+.modes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.mode{background:var(--paper);border:1px solid var(--line);border-radius:5px;overflow:hidden;text-decoration:none;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .3s}.mode:hover,.mode:focus-visible{transform:translateY(-6px)}
+.mode svg{display:block;width:100%;height:auto;border-bottom:1px solid var(--line)}
+.mode>div{padding:20px 24px 26px;display:flex;flex-direction:column;align-items:start;flex:1}.mode h2{font-size:28px;width:100%;display:flex;gap:12px;align-items:center}
+.mode kbd{margin-left:auto;font:14px var(--mono);border:1px solid var(--line);border-radius:4px;padding:2px 8px;color:var(--soft)}.mode .st{font:600 19px var(--hand);background:var(--green);color:#faf8f2;padding:2px 10px;transform:rotate(-2deg)}
+.mode .hand{margin:6px 0 20px}.mode .btn{margin-top:auto}.end{margin-top:28px;color:var(--soft);font-size:17px}
+@media(max-width:860px){.modes{grid-template-columns:minmax(0,1fr);max-width:440px;margin:auto}}
+@media(prefers-reduced-motion:reduce){.mode{transition:none}}
+</style>
 </head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="bar"><div class="in">
-  <a class="who" href="index.html">Géraud<span class="l">&nbsp;Ogounchi</span></a>
-  <nav class="toc" aria-label="Sections"><a href="#health">Health AI</a><a href="#research">Research</a><a href="#projects">Projects</a><a href="#path">Experience</a><a href="#contact">Contact</a></nav>
-  <nav class="modes" aria-label="Ways to read this portfolio"><a href="index.html" aria-current="page">Site</a><a href="notebook.html">Notebook</a><a href="paper.html">Paper</a></nav>
-</div></header>
-<main id="main">
-<section class="hero"><canvas id="heat" aria-hidden="true"></canvas><div class="in">
-  <h1 id="name">Géraud<br>Ogounchi</h1>
-  <div class="say">
-    <p>I am a mathematician who builds AI for hospitals, African languages and financial markets. Data Scientist at Togo AI Lab, in Lomé.</p>
-    <div class="act"><a class="btn full" href="#projects">See the work</a><a class="btn" href="CV_Geraud.pdf">Download CV (PDF)</a></div>
-    <p class="cap">Behind my name: the heat equation from my master’s thesis, solved live in your browser. Move the pointer to add heat. <button id="again" type="button">Restart it</button></p>
-  </div>
-  <img src="site/portrait.jpg" width="620" height="775" alt="Portrait of Géraud Ogounchi">
-</div></section>
-
-<section class="band" aria-label="Selected results"><div class="in nums" id="nums"></div></section>
-
-<section class="band deep" id="health"><div class="in">
-  <h2>AI for hospitals that still run on paper</h2>
-  <p class="lead">At Togo AI Lab (Agence Togo Digital), I build tools that read and transcribe medical records while the patient data stays on the local machine. These projects are internal, so their code is not public.</p>
-  <div class="three" id="healthlist"></div>
-</div></section>
-
-<section class="band"><div class="in study">
-  <div><h2>AI agents overrate their own work</h2>
-  <p>An agent that keeps its best validation score is often keeping a lucky one. Over 40 searches on two datasets, I measured that gap at 2.4 to 2.7 accuracy points.</p>
-  <p>Smoothing scores over similar solutions made the reported score more honest on both datasets. It improved the final choice on only one of them.</p>
-  <p class="go"><a href="https://github.com/Ogoun09gerbad/agent-search-smoothing">Code, data and notebook</a></p></div>
-  <a href="site/agent-search.png"><img src="site/agent-search.png" width="1400" height="571" alt="Two charts. Left: the validation score an agent sees climbs to 82.3% while the true test score stays near 79.9%. Right: smoothing reduces the optimism of the reported score on both datasets."></a>
-</div></section>
-
-<section class="band tint" id="research"><div class="in">
-  <h2>Research, from heat to holography</h2>
-  <p class="lead">My work moves between theory and experiment: partial differential equations, reinforcement learning in finance, and quantum complexity.</p>
-  <div class="rows" id="papers"></div>
-</div></section>
-
-<section class="band" id="projects"><div class="in">
-  <h2>Projects with public code</h2>
-  <div class="pick" id="pick" role="group" aria-label="Filter projects"></div>
-  <ul class="proj" id="proj"></ul>
-</div></section>
-
-<section class="band tint" id="path"><div class="in path">
-  <div><h2>Experience</h2><div class="rows" id="jobs"></div></div>
-  <div><h2 class="sub">Education</h2><div class="rows" id="studies"></div><h2 class="sub" style="margin-top:32px">Skills</h2><dl id="skills"></dl><p>I speak French and Goun natively, and work in English.</p></div>
-</div></section>
-
-<section class="band call" id="contact"><div class="in">
-  <div><h2>Write to me</h2><p class="lead">I am open to research collaborations, PhD opportunities and applied AI roles, in Africa and abroad.</p>
-  <ul><li><a href="mailto:ogounchigeraud@gmail.com">ogounchigeraud@gmail.com</a></li><li><a href="https://www.linkedin.com/in/gerogounchi2000">LinkedIn</a></li><li><a href="https://github.com/Ogoun09gerbad">GitHub</a></li><li><a href="https://huggingface.co/OGB2000">Hugging Face</a></li><li><a href="https://orcid.org/0009-0006-1440-1237">ORCID</a></li></ul></div>
-  <form id="form" action="https://formspree.io/f/mnjwbera" method="POST">
-    <label for="f-name">Name<input id="f-name" name="name" autocomplete="name" required></label>
-    <label for="f-email">Email<input id="f-email" name="email" type="email" autocomplete="email" required></label>
-    <label for="f-msg">Message<textarea id="f-msg" name="message" rows="6" required></textarea></label>
-    <button class="btn full">Send message</button><p id="status" role="status"></p>
-  </form>
-</div></section>
-</main>
-<footer><div class="in">© 2026 Géraud Badélé Ogounchi</div></footer>
-<script src="site/data.js"></script><script src="site/site.js"></script>
+<body><div class="wrap">
+<header class="top"><b>Géraud Ogounchi<span class="green">.</span></b><nav aria-label="Profiles"><a href="https://github.com/Ogoun09gerbad">GitHub</a><a href="https://www.linkedin.com/in/gerogounchi2000">LinkedIn</a><a href="CV_Geraud.pdf">CV</a></nav></header>
+<main>
+<div class="ask"><p class="hand green" style="font-size:28px">Hi, I'm Géraud</p><h1>How would you like to <em>explore</em> my work?</h1><p class="soft">Data scientist and applied mathematician in Lomé, Togo. Same story, three ways to read it.</p></div>
+<div class="modes">
+<a class="mode" href="portfolio.html"><svg viewBox="0 0 340 240" aria-hidden="true"><path fill="#f4efe3" d="M0 0h340v240H0z"/><path fill="#ece4d3" d="M0 0h64v240H0z"/><g fill="#2c2820"><path d="M10 20h34v7H10zM82 72h122v16H82z"/></g><g fill="#2d5a3d"><path d="M10 31h24v7H10zM10 62h30v6H10zM82 54h46v7H82zM82 98h80v7H82z"/></g><path fill="#b9ab92" d="M10 84h34v5H10zM10 105h30v5H10zM10 126h36v5H10zM10 147h28v5H10zM82 118h112v5H82zM82 130h118v5H82zM82 142h84v5H82z"/><path fill="#2c2820" d="M82 162h62v18H82z"/><g transform="rotate(3 270 120)"><path fill="#fff" stroke="#e0d7c3" d="M222 56h96v124h-96z"/><path fill="#2d5a3d" d="M230 64h80v92h-80z"/><path fill="none" stroke="#f4efe3" stroke-width="3" d="M234 148c20 0 22-66 36-66s16 66 36 66"/></g></svg>
+<div><h2 class="green">Interface <span class="st">start here</span><kbd>1</kbd></h2><p>The full portfolio, as a research notebook.</p><p class="hand soft">Best for a first visit</p><span class="btn full">Open the interface →</span></div></a>
+<a class="mode" href="terminal.html"><svg viewBox="0 0 340 240" aria-hidden="true"><path fill="#e9e1d0" d="M0 0h340v240H0z"/><rect x="14" y="20" width="312" height="200" rx="10" fill="#fbf9f3" stroke="#d8cfbb"/><circle cx="32" cy="38" r="5" fill="#d9534f"/><circle cx="48" cy="38" r="5" fill="#e8b13a"/><circle cx="64" cy="38" r="5" fill="#5aa65a"/><g font-family="JetBrains Mono,monospace" font-size="12" fill="#2d5a3d"><text x="32" y="78">guest@geraud:~$ <tspan fill="#2c2820">ls projects</tspan></text><text x="32" y="196">guest@geraud:~$ <tspan fill="#2c2820">█</tspan></text></g><path fill="#5c8467" d="M44 96h130v7H44zM44 118h104v7H44zM44 140h146v7H44zM44 162h92v7H44z"/><path fill="#b9ab92" d="M182 96h50v7h-50zM156 118h62v7h-62zM198 140h44v7h-44zM144 162h56v7h-56z"/></svg>
+<div><h2>Terminal<kbd>2</kbd></h2><p>Explore with commands, or just click them.</p><p class="hand soft">For the curious devs</p><span class="btn">Enter the terminal →</span></div></a>
+<a class="mode" href="book.html"><svg viewBox="0 0 340 240" aria-hidden="true"><path fill="#33261d" d="M0 0h340v240H0z"/><ellipse cx="172" cy="218" rx="98" ry="9" fill="#1c140f"/><path fill="#f4efe3" d="M230 28h12v186h-12z"/><path fill="#7c3f1d" d="M104 20h130v196H104z"/><path fill="#5a2b12" d="M104 20h14v196h-14z"/><path fill="none" stroke="#d9b978" d="M128 32h96v172h-96z"/><text x="176" y="100" text-anchor="middle" font-family="EB Garamond,Georgia,serif" font-size="17" font-weight="700" fill="#e6c98c">GÉRAUD</text><path fill="none" stroke="#e6c98c" stroke-width="2" d="M140 150c16 0 24-30 36-30s20 30 36 30"/></svg>
+<div><h2 style="color:var(--brown)">Book<kbd>3</kbd></h2><p>My journey, one page at a time.</p><p class="hand soft">For a slow read</p><span class="btn">Open the book →</span></div></a>
+</div></main>
+<footer class="end"><span>© 2026 Géraud Badélé Ogounchi</span><span class="hand">tip: press 1, 2 or 3 to jump straight in</span></footer>
+</div>
+<script>addEventListener('keydown', e => { if (e.ctrlKey || e.metaKey || e.altKey) return; const u = { 1: 'portfolio', 2: 'terminal', 3: 'book' }[e.key]; if (u) location.href = u + '.html'; });</script>
 </body>
 </html>

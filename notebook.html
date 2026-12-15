@@ -6,29 +6,25 @@
 <meta name="description" content="Three live simulations from Géraud Ogounchi's work: the heat equation, delta hedging with transaction costs, and a stochastic epidemic.">
 <link rel="icon" href="assets/img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Schibsted+Grotesk:wght@400..900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Crimson+Pro:wght@400..600&family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=JetBrains+Mono:wght@400;600&display=swap">
 <link rel="stylesheet" href="site/site.css">
 <style>
-main{max-width:980px;margin:auto;padding:clamp(40px,6vw,80px) 20px}
-h1{font-size:clamp(34px,5vw,52px);line-height:1.05;letter-spacing:-.03em}
-section{margin-top:72px}section h2{font-size:30px}section>p{margin-top:10px;max-width:66ch;color:var(--soft)}
-.cell{margin-top:20px;border:1px solid var(--line);border-radius:6px;overflow:hidden}
-pre{margin:0;padding:18px;background:var(--plum);color:#f5e8f2;font:15px/1.6 var(--mono);overflow-x:auto}pre b{color:#ffab8f;font-weight:600}
-.ctl{display:flex;flex-wrap:wrap;gap:12px 32px;align-items:end;padding:16px 18px;background:var(--tint)}
-.ctl label{flex:1 1 200px;font-size:15px}.ctl input{width:100%;height:32px;accent-color:var(--hot)}
-.ctl button,.ask button{min-height:44px;padding:0 18px;border:0;border-radius:6px;background:var(--hot);color:#fff;font-weight:600}
-svg{display:block;width:100%;height:300px}svg text{font:14px var(--sans);fill:var(--ink)}
-.out{padding:4px 18px 18px;font-size:16px}
-.ask{display:flex;gap:10px;padding:14px 18px;background:var(--tint)}.ask input{flex:1;font:16px var(--mono);padding:10px;border:1px solid var(--line);border-radius:6px;background:#fff}
+main{max-width:980px;margin:auto;padding:28px 20px 80px}
+.lab h1{font-size:clamp(38px,5vw,56px);line-height:1.05;margin-top:32px}
+section{margin-top:64px}section h2{font-size:32px}section>p{margin-top:8px;max-width:62ch;color:var(--soft)}
+.cell{margin-top:20px;border:1px solid var(--line);background:var(--paper);box-shadow:var(--shadow)}
+pre{margin:0;padding:18px;background:var(--ink);color:#f4efe3;font:15px/1.6 var(--mono);overflow-x:auto}pre b{color:#b9dcae;font-weight:600}
+.ctl{display:flex;flex-wrap:wrap;gap:12px 32px;align-items:end;padding:16px 18px;background:var(--side)}
+.ctl label{flex:1 1 200px}.ctl input{width:100%;height:32px;accent-color:var(--green);margin:0}
+svg{display:block;width:100%;height:300px}svg text{font:16px var(--body);fill:var(--ink)}
+.out{padding:4px 18px 18px}
+.ask{display:flex;gap:10px;padding:14px 18px;background:var(--side)}.ask input{flex:1;font:16px var(--mono);padding:10px;border:1px solid var(--line);background:#fff}
 #log{padding:18px;min-height:120px}#log li{padding:8px 0}
 </style>
 </head>
 <body>
-<header class="bar"><div class="in">
-  <a class="who" href="index.html">Géraud<span class="l">&nbsp;Ogounchi</span></a>
-  <nav class="modes" style="margin-left:auto" aria-label="Ways to read this portfolio"><a href="index.html">Site</a><a href="notebook.html" aria-current="page">Notebook</a><a href="paper.html">Paper</a></nav>
-</div></header>
-<main>
+<main class="lab">
+<a class="hand" href="portfolio.html">← Back to the portfolio</a>
 <h1>My work, as experiments you can run</h1>
 <p class="lead">Three small simulations of subjects I have studied. Change a value and the result is computed again. The Python shows the idea; your browser runs the same model in JavaScript.</p>
 
@@ -47,14 +43,13 @@ svg{display:block;width:100%;height:300px}svg text{font:14px var(--sans);fill:va
 <section><h2>Small epidemics are a matter of luck</h2>
 <p>From the mathematical biology workshop. The differential equation gives one curve. Random epidemics with the same parameters can die out at once.</p>
 <div class="cell"><pre id="c3"></pre>
-<div class="ctl"><label for="r0">Basic reproduction number R₀<input id="r0" type="range" min="5" max="40" value="18"></label><button id="roll" type="button">Run again</button></div>
+<div class="ctl"><label for="r0">Basic reproduction number R₀<input id="r0" type="range" min="5" max="40" value="18"></label><button class="btn dark" id="roll" type="button">Run again</button></div>
 <svg id="s3" role="img" aria-label="Twenty random epidemics and the deterministic curve"></svg><p class="out" id="o3"></p></div></section>
 
 <section><h2>Ask the notebook</h2>
 <p>Type projects, papers, experience, skills or contact. Any other word searches my projects and papers.</p>
-<div class="cell"><form class="ask" id="ask"><input id="q" aria-label="Command or search" value="papers" autocomplete="off"><button>Run</button></form><div id="log" aria-live="polite"></div></div></section>
+<div class="cell"><form class="ask" id="ask"><input id="q" aria-label="Command or search" value="papers" autocomplete="off"><button class="btn dark">Run</button></form><div id="log" aria-live="polite"></div></div></section>
 </main>
-<footer><div class="in">© 2026 Géraud Badélé Ogounchi</div></footer>
-<script src="site/data.js"></script><script src="site/notebook.js"></script>
+<script src="site/data.js"></script><script src="site/modes.js"></script><script src="site/notebook.js"></script>
 </body>
 </html>

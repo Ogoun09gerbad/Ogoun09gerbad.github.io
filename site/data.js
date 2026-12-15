@@ -1,5 +1,5 @@
-// Single source of content for index.html, notebook.html and paper.html.
-// To add a project, paper or job: edit this file only.
+// Single source of content for portfolio.html, terminal.html, book.html and notebook.html.
+// To add a project, paper, job or event: edit this file only.
 const GH = 'https://github.com/Ogoun09gerbad/';
 const DATA = {
   results: [
@@ -23,6 +23,7 @@ const DATA = {
   ],
   // k: language | learning | maths | data
   projects: [
+    { k: 'learning', t: 'AI agents overrate their own work', d: 'An agent that keeps its best validation score is often keeping a lucky one. Over 40 searches on two datasets, I measured that gap at 2.4 to 2.7 accuracy points. Smoothing made the reported score more honest on both datasets, but improved the final choice on only one.', s: 'scikit-learn, agentic search, kernel smoothing', u: GH + 'agent-search-smoothing', i: 'site/agent-search.png', ia: 'Charts: the score the agent sees climbs to 82.3% while the true score stays near 79.9%' },
     { k: 'language', t: 'Wolof everyday chatbot', d: 'Qwen3-0.6B fine-tuned with LoRA, with retrieval and a safety filter, deployed as a Gradio Space. Team SunuTech, AIMS Senegal.', s: 'LoRA, Qwen3, Gradio', u: GH + 'sunutech-wolof-chatbot' },
     { k: 'language', t: 'RAG on scientific papers', d: 'Chunking strategies, embedding benchmark and cross-encoder reranking over 100 to 200 NLP papers. Team SunuTech.', s: 'RAG, embeddings, reranking', u: GH + 'Project-genAI' },
     { k: 'language', t: 'AI web research agent', d: 'Scrapes pages into a ChromaDB knowledge base, then answers with grounded retrieval and conversation memory.', s: 'FastAPI, LangChain, ChromaDB', u: GH + 'ai-web-research-agent' },
@@ -31,7 +32,7 @@ const DATA = {
     { k: 'learning', t: 'Real-time traffic detection', d: 'Object detection and traffic monitoring on live video streams.', s: 'OpenCV, PyTorch', u: GH + 'Real-time-traffic-detection' },
     { k: 'learning', t: 'Object detection, two frameworks', d: 'Side-by-side detection experiments in PyTorch and TensorFlow, comparing several architectures.', s: 'PyTorch, TensorFlow', u: GH + 'object-detection-pytorch-tensorflow' },
     { k: 'maths', t: 'Air quality and sensor placement', d: 'Pollution forecasting, then submodular optimization of where to put sensors, on sensors.AFRICA data.', s: 'Forecasting, submodular optimization', u: GH + 'ENVIRONMENTAL-HEALTH-IN-A-SMART-CITIES-AIR-QUALITY-FORECASTING-AND-OPTIMAL-SENSOR-PLACEMENT-CITY' },
-    { k: 'learning', t: 'Baltic Sea temperature', d: 'Rebuilds daily sea temperature from a coarse field and 120 simulated stations. A Gaussian process cuts the error by about 30%; neural fields come close but do not beat it.', s: 'PyTorch, Gaussian processes, neural fields', u: GH + 'baltic-neural-field' },
+    { k: 'learning', t: 'Baltic Sea temperature', d: 'Rebuilds daily sea temperature from a coarse field and 120 simulated stations. A Gaussian process cuts the error by about 30%; neural fields come close but do not beat it.', s: 'PyTorch, Gaussian processes, neural fields', u: GH + 'baltic-neural-field', i: 'site/photos/baltic-maps.png', ia: 'Maps of Baltic Sea surface temperature from each method' },
     { k: 'maths', t: 'Portfolio optimization dashboard', d: 'Modern Portfolio Theory with Monte Carlo simulation and Sharpe ratio maximization on real market data.', s: 'Streamlit, yFinance', u: GH + 'portfolio-optimization' },
     { k: 'maths', t: 'Mathematical biology notebooks', d: 'Stochastic and deterministic epidemic models, with a two-strain model and waning immunity.', s: 'Gillespie SSA, ODEs', u: GH + 'mathematical-biology-workshop-2026' },
     { k: 'data', t: 'Dakar auto scraper', d: 'Collects, cleans and visualizes vehicle listings from a Senegalese marketplace.', s: 'Streamlit, web scraping', u: GH + 'App-Collection-Data', x: 'https://data-collection-real-time.streamlit.app/' },
@@ -49,6 +50,13 @@ const DATA = {
     { y: '2025 to 2026', t: 'MSc in Data Science, Big Data and AI', w: 'AIMS Senegal, AIMS Presidential Scholarship' },
     { y: '2023 to 2025', t: 'Master’s in Fundamental Mathematics and Applications', w: 'IMSP, Benin' },
     { y: '2021 to 2022', t: 'Bachelor’s in Mathematics and Computer Science', w: 'Faculty of Sciences and Technology, Natitingou, Benin' }
+  ],
+  interests: ['Reading', 'Music', 'Drawing', 'Travel'],
+  // Events, newest first. i: photos as [file, description]
+  moments: [
+    { y: 'October 2026', k: 'Training', t: 'Teaching AI to women researchers', w: 'Lomé, Togo', d: 'I was a trainer in an advanced AI programme for women researchers and PhD students: applied NLP, computer vision, model deployment and project mentoring.', i: [['site/photos/training.jpg', 'Géraud and another person holding a certificate of participation in front of a ProDigiT banner']] },
+    { y: '19 to 23 October 2026', k: 'Workshop', t: 'Mathematical biology in Ghana', w: 'AIMS Ghana', d: 'A week led by Prof. Nick Monk on random and deterministic models of epidemics and immunity. My notes and notebooks are public.', u: GH + 'mathematical-biology-workshop-2026', i: [['site/photos/ghana-lab.jpg', 'Participants working together at computers during the AIMS Ghana workshop'], ['site/photos/ghana-group.jpg', 'Group photo of the workshop participants in front of UNESCO and DAAD banners']] },
+    { y: '15 June 2026', k: 'Competition', t: 'Python Programming Challenge', w: 'AIMS Senegal', d: 'A full day of individual algorithmic problems in Python, without AI tools: an open round, then knockout rounds.', i: [['site/photos/python-challenge.jpg', 'Géraud holding a certificate of participation at the AIMS Senegal Python Programming Challenge'], ['site/photos/python-poster.png', 'Poster of the Python Programming Challenge, 2026 edition']] }
   ],
   skills: [
     ['Speech and document AI', 'ASR (w2v-BERT 2.0, Whisper), OCR (TrOCR, Qwen2.5-VL), clinical NER, de-identification, HL7 FHIR'],
