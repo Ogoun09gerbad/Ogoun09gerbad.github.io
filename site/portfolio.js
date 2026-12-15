@@ -5,7 +5,7 @@ const links = l => `<div class="go">${l.map(([n, u]) => `<a href="${u}">${n} →
 const kinds = { all: 'All', language: 'Language models', learning: 'Machine learning', maths: 'Maths and finance', data: 'Data apps' };
 
 put('interests', DATA.interests, t => `<li>${t}</li>`);
-put('skills', DATA.skills, ([t, s]) => `<div><p class="hand">${t}</p>${tags(s)}</div>`);
+put('skills', DATA.skills, ([t, s]) => `<div><p class="label">${t}</p>${tags(s)}</div>`);
 put('health', DATA.health, h => `<li class="card"><h3>${h.t}</h3><p>${h.d}</p>${tags(h.s, 'mint')}</li>`);
 const [first, ...rest] = DATA.projects;
 $('feat').innerHTML = `<article class="card feat"><span class="flag">Featured</span><a href="${first.i}"><img src="${first.i}" alt="${first.ia}"></a><div><p class="kind" style="margin:0">${kinds[first.k]}</p><h3>${first.t}</h3><p>${first.d}</p>${links([['See the code', first.u]])}</div></article>`;
@@ -19,7 +19,7 @@ $('pick').onclick = e => { const k = e.target.dataset.k; if (k) { show(k); $('pi
 const line = r => `<div class="line"><div class="y">${r.y}</div><div class="x"><h3>${r.t}</h3><p class="w">${r.w}</p>${r.d ? `<p class="d">${r.d}</p>` : ''}</div></div>`;
 put('jobs', DATA.jobs, line); put('studies', DATA.studies, line);
 const frame = ([f, alt]) => `<figure class="pol ${/poster|strategy/.test(f) ? 'fit' : /challenge|training/.test(f) ? 'tall' : ''}"><a href="${f}"><img src="${f}" alt="${alt}" loading="lazy"></a></figure>`;
-put('momlist', DATA.moments, m => `<article class="mom"><div class="pics">${m.i.map(frame).join('')}</div><div><p class="kind" style="margin:0">${m.k}, ${m.y}</p><h3 style="font-size:32px">${m.t}</h3><p class="green">${m.w}</p><p class="soft">${m.d}</p>${m.u ? links([['Notes and notebooks', m.u]]) : ''}</div></article>`);
+put('momlist', DATA.moments, m => `<article class="mom"><div class="pics">${m.i.map(frame).join('')}</div><div><p class="kind" style="margin:0">${m.k}, ${m.y}</p><h3 style="font-size:24px">${m.t}</h3><p class="accent">${m.w}</p><p class="soft">${m.d}</p>${m.u ? links([['Notes and notebooks', m.u]]) : ''}</div></article>`);
 put('papers', DATA.papers, p => `<article class="res"><div class="y">${p.y}</div><div><h3>${p.t}</h3><p class="w">${p.w}</p><p class="d">${p.d}</p></div>${links(p.l)}</article>`);
 
 // Sidebar: mobile menu and current section.

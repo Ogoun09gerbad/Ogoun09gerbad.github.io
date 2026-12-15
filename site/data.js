@@ -14,6 +14,7 @@ const DATA = {
     { t: 'Handwritten records, readable', d: 'TrOCR is being fine-tuned on a handwriting corpus with official splits. Real records are used only for the final test, once the model is frozen. The target exchange format is HL7 FHIR.', s: 'TrOCR, Transformers, HL7 FHIR' }
   ],
   papers: [
+    { y: 'In progress', t: 'AIM²P: verified AI reasoning in mathematics and mathematical physics', w: 'Open research programme, founder', d: 'A language model reasons, SymPy computes and critiques, and Lean 4 certifies. The research proposal and AMP-Bench-mini, a 40-problem benchmark, are public.', l: [['Repository', 'https://github.com/AIM2P/research']] },
     { y: 'In preparation', t: 'Deep hedging and reinforcement learning: a variance gap', w: 'With Yaé Ulrich Gaba', d: 'Explains and quantifies the variance gap between deep hedging and model-free reinforcement learning hedgers under market frictions.', l: [] },
     { y: '2026', t: 'Holographic Krylov Complexity from Gravity', w: 'MIORPA research report, University of Oxford', d: 'A Routhian reduction makes the holographic momentum–complexity dictionary consistent for charged probes. Checked symbolically and numerically.', l: [['Zenodo', 'https://doi.org/10.5281/zenodo.22675312'], ['Code', GH + 'Holographic-Krylov-Complexity']] },
     { y: '2026', t: 'From Delta to Policy: Benchmarking Reinforcement Learning against Black–Scholes Delta Hedging under Market Frictions', w: 'MSc thesis, AIMS Senegal', d: 'Ten learned hedging methods against three classical hedges, with transaction costs and Heston stochastic volatility, and tests corrected for multiple comparisons.', l: [] },
@@ -40,6 +41,7 @@ const DATA = {
   ],
   jobs: [
     { y: '2026 to now', t: 'Data Scientist', w: 'Togo AI Lab, Agence Togo Digital', d: 'Privacy-first AI for health records and dictation. I also ran a field diagnostic in a public hospital and wrote the requirements for an information system interoperable with DHIS2.' },
+    { y: '2026 to now', t: 'Founder, AIM²P', w: 'African AI for Mathematics & Mathematical Physics', d: 'Open research initiative on mathematical reasoning that a computer can verify, with language models, SymPy and Lean 4.' },
     { y: 'Oct 2026', t: 'AI Trainer', w: 'Advanced AI training for women researchers and PhD students, Lomé', d: 'Applied NLP, computer vision, model deployment and project mentoring.' },
     { y: 'Jul to Sep 2026', t: 'MIORPA Research Fellow', w: 'Mathematical Institute, University of Oxford (remote)', d: 'Eight weeks of one-to-one research on holographic Krylov complexity.' },
     { y: '2026', t: 'Challenge organizer', w: 'AIMS Senegal', d: 'Brain tumor MRI classification: data curation, grading, leaderboard and baseline.' },
